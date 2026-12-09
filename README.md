@@ -25,7 +25,7 @@ A retrospective multi-asset ETF study comparing conventional benchmarks with con
 
 The original research was developed with extensive AI assistance in coding, debugging, methodological review and writing. I executed the original notebook in Google Colab and participated in reviewing results and resolving implementation issues. These checks are internal computational verification, not independent audit or formal peer review.
 
-The methodological release candidate is being prepared separately from the private empirical archive. Historical data and empirical outputs are excluded from the candidate pending data-rights review.
+[View the public methodology and code project](https://github.com/nurlan-finance/portfolio-optimization-research). The full empirical archive remains private; historical data and empirical outputs are excluded from the public project pending data-rights review.
 
 ## Tools used in research
 
